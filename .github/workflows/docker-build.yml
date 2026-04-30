@@ -15,13 +15,13 @@ jobs:
         runs-on: ubuntu-latest
         steps:
             - name: Checkout repo
-              uses: actions/checkout@v4
+              uses: actions/checkout@v5
               with:
                 token: ${{ secrets.REPO_KEY }}
                 ref: main
 
             - name: Login to GHCR
-              uses: docker/login-action@v2
+              uses: docker/login-action@v4
               with:
                 registry: ghcr.io
                 username: ${{ github.actor }}
